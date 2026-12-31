@@ -49,6 +49,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Zeros and Ones](https://www.tensortonic.com/problems/numpy-zeros-ones?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create a two-dimensional float64 NumPy array of a requested shape filled entirely with zeros or ones. |
 | [Tensor Operations](https://www.tensortonic.com/problems/pytorch-tensor-arithmetic?utm_source=github&utm_medium=community&utm_campaign=solutions) | Perform common element-wise and matrix tensor operations: add, multiply, matmul, power, and max. |
 | [Tensor Factory](https://www.tensortonic.com/problems/pytorch-tensor-creation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create PyTorch tensors with zeros, ones, or a constant fill value using the requested shape and dtype. |
+| [Tensor Shape Manipulation](https://www.tensortonic.com/problems/pytorch-tensor-reshape?utm_source=github&utm_medium=community&utm_campaign=solutions) | Reshape tensors using three common PyTorch operations: flatten to collapse into 1D, squeeze to remove size-1 dimensions. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/maurya_yash152?utm_source=github&utm_medium=community&utm_campaign=solutions)
